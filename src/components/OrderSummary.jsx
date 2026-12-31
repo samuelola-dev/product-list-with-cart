@@ -7,7 +7,7 @@ const OrderSummary = ({cart, setCart}) => {
 
     const emptyOrder = (
         <div className="empty-order">
-            <img  src={"/images/illustration-empty-cart.svg"} />
+            <img src={"/images/illustration-empty-cart.svg"} alt="" />
             <p>Your added items will appear here</p>
         </div>
     );
@@ -36,7 +36,7 @@ const OrderSummary = ({cart, setCart}) => {
             </div>
         
             <div className="cart-info">
-                <img src={"/images/icon-carbon-neutral.svg"}/>
+                <img src={"/images/icon-carbon-neutral.svg"} alt=""/>
                 <p>This is a <span>carbon-neutral</span> delivery</p>
             </div>
         

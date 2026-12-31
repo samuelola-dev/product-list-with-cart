@@ -22,7 +22,7 @@ const OrderConfirmation = ({cart, setCart, confirm, setConfirm}) => {
         <dialog ref={dialogRef}>
             <div className="dialog-content">
 
-                <img src={"/images/icon-order-confirmed.svg"}/>
+                <img src={"/images/icon-order-confirmed.svg"} alt=""/>
                 <h2>Order Confirmed</h2>
                 <p>We hoped you enjoyed your food</p>
 

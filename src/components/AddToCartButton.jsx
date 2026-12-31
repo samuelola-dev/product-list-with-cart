@@ -38,7 +38,7 @@ const AddToCartButton = ({amount, product, cart, setCart}) => {
 
     const addToCart = (
         <button className="add-to-cart" onClick={increaseAmount}>
-            <img src={"/images/icon-add-to-cart.svg"} alt="cart button"/>
+            <img src={"/images/icon-add-to-cart.svg"} alt=""/>
             <span>Add to Cart</span>
         </button>
     )
@@ -46,20 +46,22 @@ const AddToCartButton = ({amount, product, cart, setCart}) => {
     const amountControl = (
         <div className="amount-control">
 
-            {/* increase */}
+            {/* decrease */}
             <button
                 onClick={decreaseAmount}
+                aria-label={`Decrease quantity of ${product.name}`}
             >
-                <img src={"/images/icon-decrement-quantity.svg"}/>
+                <img src={"/images/icon-decrement-quantity.svg"} alt=""/>
             </button>
 
             <span>{amount}</span>
 
-            {/* decrease */}
+            {/* increase */}
             <button
                 onClick={increaseAmount}
+                aria-label={`Increase quantity of ${product.name}`}
             >
-                <img src={"/images/icon-increment-quantity.svg"} alt="increase"/>
+                <img src={"/images/icon-increment-quantity.svg"} alt=""/>
             </button>
         </div>
     )

@@ -18,8 +18,8 @@ const CartItem = ({name, amount, price, cart, setCart}) => {
                     <span>${total.toFixed(2)}</span>
                 </p>
             </div>
-            <button className="remove-item" onClick={removeItem}>
-                <img src={"/images/icon-remove-item.svg"}/>
+            <button className="remove-item" onClick={removeItem} aria-label={`Remove ${name} from cart`}>
+                <img src={"/images/icon-remove-item.svg"} alt=""/>
             </button>
         </div>
     );

@@ -36,6 +36,7 @@ const ProductCard = ({product, cart, setCart}) => {
             <img 
                 className={amount > 0 ? "image active" : "image"}
                 src={imageSrc}
+                alt={name}
             />
 
             <AddToCartButton
